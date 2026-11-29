@@ -542,6 +542,10 @@ def _infer_pdb_element(line: str) -> str:
 
 
 def _normalize_pdb_for_meeko(in_path: str, out_path: str) -> None:
+    try:
+        from .mk_prepare_receptor import order_pdb_atoms_for_meeko
+    except ImportError:
+        from mk_prepare_receptor import order_pdb_atoms_for_meeko
     out_lines = []
     serial = 1
     with open(in_path) as f:
@@ -556,7 +560,7 @@ def _normalize_pdb_for_meeko(in_path: str, out_path: str) -> None:
             out_lines.append(new_line.rstrip() + "\n")
             serial += 1
     with open(out_path, "w") as f:
-        f.writelines(out_lines)
+        f.write(order_pdb_atoms_for_meeko("".join(out_lines)))
 
 
 def _meeko_prepare_receptor_cmd() -> list[str] | None:

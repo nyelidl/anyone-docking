@@ -167,7 +167,7 @@ def prepare_flexible(receptor_pdb, receptor_pdbqt, residues, *, max_residues=Non
     protein.write_text("".join(l for l in rows if l.startswith("ATOM  ") and
                                l[76:78].strip().upper() != "H" and not l[12:16].strip().startswith("H")) + "END\n")
     prefix = directory / "meeko"
-    command = list(meeko_command or [sys.executable, "-m", "meeko.cli.mk_prepare_receptor"])
+    command = list(meeko_command or [sys.executable, str(Path(__file__).with_name("mk_prepare_receptor.py"))])
     spec = ",".join(("" if r.startswith("_:") else r.split(":")[0]) + ":" + r.split(":")[1] for r in residues)
     command += ["--read_pdb", str(protein), "-o", str(prefix), "-p", "-f", spec, "--allow_bad_res"]
     for old in directory.glob("meeko*.pdbqt"):
