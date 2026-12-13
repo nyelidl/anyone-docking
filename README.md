@@ -395,15 +395,15 @@ Depending on the interface, diagrams use ACD, RDKit, ProLIF, or PoseView. ACD's 
 
 AI interfaces orchestrate the existing ACD backend; they are not separate docking engines.
 
-### Anyone Can Dock GPT
+### Anyone Can Dock GPT (add plug in)
 
-[Open Anyone Can Dock GPT →](https://chatgpt.com/g/g-6a0455faa96481918503be2b696e13ce-anyone-can-dock-gpt)
+[Open Anyone Can Dock GPT →](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631)
 
 [Watch the docking walkthrough →](https://youtu.be/nic3YhyMyTE)
 
 ### MCP clients
 
-Compatible clients, including configured ChatGPT and Claude connections, can use the same ACD MCP service:
+Compatible clients, including configured Gemini and Claude connections, can use the same ACD MCP service:
 
 ```text
 https://anyone-can-dock-mcp.anyonecandock.workers.dev/mcp
