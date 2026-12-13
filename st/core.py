@@ -6214,6 +6214,9 @@ def draw_interaction_diagram_interactive(
                        "ligand_svg": lig_svg, "title": title})
 
 
+# Use the packaged receptor implementation before installing UI-specific adapters.
+from anyonecandock.core import prepare_receptor
+
 # Optional flexible receptor support; rigid workflows retain their original code paths.
 try:
     from .flexible_docking import install as _install_flexible_docking

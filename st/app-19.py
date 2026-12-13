@@ -5049,6 +5049,8 @@ if _shared_status["ready"]:
     JOINT_WORKDIR.mkdir(exist_ok=True)
     from flexible_ui import download as _shared_flex_download
     _shared_flex_download(st, st.session_state["shared_receptor_pdbqt"], "shared_", result_root=WORKDIR)
+elif _shared_status.get("blocked"):
+    st.error(_shared_status["message"])
 else:
     st.info(_shared_status["message"])
 

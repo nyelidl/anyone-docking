@@ -442,6 +442,8 @@ def install(namespace):
         result = original_prepare(*args, **kwargs)
         if result.get("success"):
             try:
+                if flexible_residues and result.get("prep_meta", {}).get("rigid_heme_centers"):
+                    raise ValueError("Rigid heme templates require rigid-receptor docking.")
                 command = namespace.get("_meeko_prepare_receptor_cmd", lambda: None)()
                 result["flexibility"] = prepare_flexible(result["rec_fh"], result["rec_pdbqt"], flexible_residues,
                                                           meeko_command=command)
