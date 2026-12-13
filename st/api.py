@@ -78,7 +78,7 @@ except Exception:
 
 
 API_TITLE = "Anyone Can Dock API"
-API_VERSION = "0.3.0"  # [REV] env-configurable resource limits
+API_VERSION = "0.3.1"
 BASE_WORKDIR = Path(os.getenv("ACD_API_WORKDIR", "/tmp/anyone_can_dock_api")).resolve()
 BASE_WORKDIR.mkdir(parents=True, exist_ok=True)
 
