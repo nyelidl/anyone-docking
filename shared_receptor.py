@@ -140,6 +140,11 @@ def sync(state, core, wdir):
             state["r_prepared"] = redock_prepared
     state["shared_active_signature"] = signature
     state["shared_active_revision"] = revision
+    report = (state.get("r_inspection") or {}).get("pocket_report", {})
+    if report.get("blocked"):
+        for prefix in ("", "b_", "m_"):
+            state[prefix + "receptor_done"] = False
+        return {"ready": False, "blocked": True, "message": report["reason"]}
     results = Path(wdir) / "docking_runs" / signature[:20]
     results.mkdir(parents=True, exist_ok=True)
     state["shared_active_results_dir"] = str(results)
