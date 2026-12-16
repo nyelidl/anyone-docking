@@ -1,4 +1,5 @@
 streamlit>=1.35
+anyonecandock==1.4.5
 streamlit-ketcher==0.0.1
 prody>=2.4
 rdkit>=2023.3
