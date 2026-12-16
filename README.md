@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/nyelidl/anyone-docking/main/any-L.svg" width="32" alt="A"> nyone can dock, everyone can do!
 
-***One molecular docking workflow, four ways to run.***
+***One molecular docking workflow, four ways to run, and an AI partner for scientific discovery.***
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nyelidl.github.io/anyone-docking/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/anyonecandock/)
@@ -8,10 +8,31 @@
 
 Anyone Can Dock (ACD) combines receptor and ligand preparation, molecular docking, pose visualization, and interaction analysis. Choose a **browser app**, a **local graphical interface**, an **automation-friendly CLI**, or a **Google Colab notebook with additional docking engines**.
 
-> From structure preparation to pose analysis, with fewer setup steps.
+Beyond these four computational interfaces, **Anyone Can Dock AGENTIC** brings natural-language scientific guidance, research planning, docking execution, and critical interpretation together in ChatGPT.
+
+> From structure preparation to pose analysis — and from running calculations to understanding what they mean.
 
 📘 **[Interactive tutorial and hands-on exercises →](https://nyelidl.github.io/Docking_workshop/#en/intro)**  
-📢 **[Follow ACD on Facebook →](https://www.facebook.com/anyonecandock/)**
+📢 **[Follow ACD on Facebook →](https://www.facebook.com/anyonecandock/)**  
+🤖 **[Open Anyone Can Dock AGENTIC in ChatGPT →](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631)**
+
+---
+
+## 🧠 NEW: Anyone Can Dock AGENTIC v1.2.0
+
+<div align="center">
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631">
+    <img src="dockgpt/agentic_ACD.png" width="850" alt="Anyone Can Dock AGENTIC — Your AI docking partner">
+  </a>
+</div>
+
+**Not just a docking tool — your AI docking partner.**
+
+Running molecular docking is easier than ever. Knowing which structure to use, how to design a scientifically meaningful calculation, and what the results actually mean is another challenge. ACD AGENTIC is designed to help bridge that knowledge gap through 13 domain-specific scientific skills and the existing ACD computational backend.
+
+[![Try ACD AGENTIC in ChatGPT](https://img.shields.io/badge/Try%20ACD%20AGENTIC-ChatGPT-10a37f?style=for-the-badge)](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631)
+
+[Explore the Agentic capabilities and example prompts ↓](#-anyone-can-dock-agentic--ai-interfaces)
 
 ---
 
@@ -391,15 +412,101 @@ Depending on the interface, diagrams use ACD, RDKit, ProLIF, or PoseView. ACD's 
 
 ---
 
-## 🤖 Optional AI interfaces
+## 🤖 Anyone Can Dock AGENTIC & AI interfaces
 
-AI interfaces orchestrate the existing ACD backend; they are not separate docking engines.
+**Best for:** researchers, educators, students, and newcomers who want to understand, plan, perform, and critically interpret molecular docking through natural conversation.
 
-### Anyone Can Dock GPT (add plug in)
+### Anyone Can Dock AGENTIC v1.2.0 (ChatGPT plugin)
 
-[Open Anyone Can Dock GPT →](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631)
+ACD AGENTIC extends the original Anyone Can Dock GPT with a scientific orchestration layer comprising **13 scientific skills: one master skill and 12 specialist skills**. It combines domain-specific guidance, decision rules, evidence checks, and the existing ACD tools to support research from the initial question to the interpretation of results.
 
-[Watch the docking walkthrough →](https://youtu.be/nic3YhyMyTE)
+This is an instruction- and tool-augmented AI assistant, not a newly trained language model or a separate docking engine. Docking calculations are performed by the existing ACD backend.
+
+#### Beyond clicking Dock
+
+| Research stage | How ACD AGENTIC is designed to help |
+|---|---|
+| Understand | Clarify the research objective, explain relevant concepts, and identify missing information. |
+| Plan | Discuss receptor and ligand selection, pocket definition, docking settings, and suitable controls. |
+| Execute | Use the available ACD tools to submit authorized docking jobs and retrieve their actual status and results. |
+| Interpret | Review predicted poses, docking scores, structural interactions, and available redocking evidence. |
+| Critique | Identify limitations, possible artifacts, unsupported conclusions, and missing validation. |
+| Explore | Discuss testable hypotheses, medicinal chemistry considerations, and possible follow-up studies. |
+
+#### 13 scientific skills
+
+| Skill | Focus |
+|---|---|
+| **ACD Scientific Brain** | Master orchestration, intent recognition, workflow planning, and evidence-based review |
+| AutoDock Vina | Docking methodology, protocol selection, and result interpretation |
+| Binding-site analysis | Pocket selection and structural evidence |
+| UniProt / RCSB PDB | Target identity and experimental structure selection |
+| RDKit | Ligand identity, stereochemistry, and molecular preparation guidance |
+| Medicinal chemistry | SAR reasoning and review of possible molecular modifications |
+| ChEMBL | Interpretation of verified bioactivity evidence |
+| DiffDock | Advisory comparison of docking approaches and review of supplied results |
+| Molecular dynamics | Simulation planning and interpretation of supplied evidence |
+| Literature review | Evaluation of relevant published scientific evidence |
+| Scientific critical thinking | Error detection, evidence quality, and uncertainty |
+| Hypothesis generation | Development of testable scientific hypotheses |
+| Scientific writing | Reproducible methods and evidence-based reporting |
+
+The specialist skills provide scientific guidance; they do not independently install or execute every method listed above. MD, DiffDock, quantum chemistry, and external pose validators are not provided as new computational engines by the Agentic plugin.
+
+#### How it works
+
+```mermaid
+flowchart TD
+    A[Research question] --> B[ACD Scientific Brain]
+    B --> C[Specialist scientific skills]
+    C --> D[Evidence review and research plan]
+    D --> E{Computation requested and authorized?}
+    E -->|Yes| F[Existing ACD docking tools]
+    E -->|No| G[Scientific guidance]
+    F --> H[Retrieve and review results]
+    H --> I[Critical interpretation and next steps]
+    G --> I
+```
+
+ACD AGENTIC can support advisory, planning, execution, and critical-review workflows. A question about methodology does not require submitting a docking job. When docking is requested, the assistant should verify inputs, use the returned job ID, and distinguish completed results from queued, running, or failed jobs.
+
+#### Get started
+
+1. [Open Anyone Can Dock AGENTIC (Anyone Can Dock GPT) in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631).
+2. Select **Try in chat** and connect the plugin if prompted.
+3. Describe your scientific question in natural language. English, Thai, Japanese, and mixed-language requests are supported by the skill instructions.
+4. Review the proposed workflow, authorize computation when needed, and discuss the returned results.
+
+**Example prompts**
+
+```text
+Plan an EGFR docking comparison without submitting any jobs.
+
+Find gefitinib in PubChem and show its identifier without docking.
+
+Dock erlotinib against PDB 1M17 at pH 7.4 using the co-crystal ligand to define the pocket.
+
+Explain what a docking score can and cannot establish.
+
+Review the interactions in my completed docking job and identify what evidence is missing.
+
+Based on the verified binding pose, discuss possible SAR hypotheses and how to test them.
+```
+
+[Open ACD AGENTIC in ChatGPT →](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631) · [Watch the docking walkthrough →](https://youtu.be/nic3YhyMyTE)
+
+#### Making computational science more accessible
+
+ACD aims to reduce barriers to scientific discovery: accessible hosted docking for users with limited computing resources, user-friendly interfaces for those facing technical barriers, and AI-assisted guidance for those seeking domain knowledge or help interpreting their results.
+
+#### Scientific scope and limitations
+
+- AI-generated guidance is not a substitute for expert review or experimental validation.
+- Docking scores and predicted poses do not establish experimental affinity, inhibition, selectivity, or biological activity.
+- Medicinal chemistry suggestions are hypotheses for further evaluation, not validated molecular designs or an autonomous optimization loop.
+- The assistant should report unavailable tools, missing evidence, and failed or incomplete calculations rather than invent results.
+- The Agentic release version is separate from ACD CLI/PyPI versions. ChatGPT account access, plugin permissions, and hosted computation availability may vary.
+- Comparative scientific benchmarking of the Agentic skills is not yet established; no improvement over other LLMs or docking workflows is claimed.
 
 ### MCP clients
 
