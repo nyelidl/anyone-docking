@@ -22,7 +22,7 @@ Beyond these four computational interfaces, **Anyone Can Dock AGENTIC** brings n
 
 <div align="center">
   <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631">
-    <img src="dockgpt/agentic_ACD.png" width="850" alt="Anyone Can Dock AGENTIC — Your AI docking partner">
+    <img src="dockgpt/agentic_ACD.png" width="220" alt="Anyone Can Dock AGENTIC — Your AI docking partner">
   </a>
 </div>
 
