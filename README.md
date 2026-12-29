@@ -51,7 +51,7 @@ Running molecular docking is easier than ever. Knowing which structure to use, h
 | Results | Interactive 3D, 2D diagrams, tables, downloads | Interactive 3D, 2D diagrams, tables, downloads | Structure files, tables, diagrams, logs | Notebook 3D views, ProLIF analysis, downloads |
 | Automated Gemini interpretation | — | — | — | Optional; requires configuration |
 | Where docking runs | Hosted server | Your computer | Your computer or server | Colab runtime |
-| Start here | [Open Online →](https://nyelidl.github.io/anyone-docking/) | [Local installation](#-acd-local) | [CLI installation](#-acd-cli) | [Open notebook →](https://colab.research.google.com/drive/1tApXZyT3CGziMTLG86oQe6Q7WSycK196?usp=sharing) |
+| Start here | [Open Online →](https://nyelidl.github.io/anyone-docking/) | [Local installation](#-acd-local) | [CLI installation](#-acd-cli) | [Open notebook →](https://colab.research.google.com/drive/1SUxGipezaWyVV59M_LtvMProG1H0eqZM?usp=sharing) |
 
 ¹ CLI engine downloads depend on the operating system. **Co-Dock and flexible receptor docking use Vina only.** GNINA's managed binary requires Linux x86-64; VinaXB has no native Apple Silicon binary. Engine binaries download on first use on supported platforms; they are not bundled in the Python wheel.
 
