@@ -4994,7 +4994,7 @@ if not _OBABEL_OK:
 
 st.markdown(f"{_pill('Vina 1.2.7 ready', 'success')} ", unsafe_allow_html=True)
 st.markdown(
-    "*For heavy usage, we recommend [Google Colab](https://colab.research.google.com/drive/1tApXZyT3CGziMTLG86oQe6Q7WSycK196?usp=sharing) or a local version. "
+    "*For heavy usage, we recommend [Google Colab](https://colab.research.google.com/drive/1SUxGipezaWyVV59M_LtvMProG1H0eqZM?usp=sharing) or a local version. "
     "For more information, visit [GitHub](https://github.com/nyelidl/anyone-docking).*"
 )
 st.markdown('<hr class="step-divider">', unsafe_allow_html=True)
